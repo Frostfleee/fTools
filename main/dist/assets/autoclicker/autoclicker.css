@@ -1,0 +1,437 @@
+/*——/ Auto Clicker /————————————————————————————————————————*/
+
+/* The shared controls (key inputs, number fields, segmented switches, small
+   buttons, switches) are in styles.css; this sets their sizes here and lays
+   out the tab: Basic (six cards), Advanced (every setting in a scrolling
+   grid) and the editors (inputs, speed, position, stop, apps). */
+
+.autoclicker {
+    position: relative;
+    width: 455px;
+    height: 150px;
+    top: 5px;
+    left: 5px;
+    font-family: "Segoe UI Variable Text", "Segoe UI", sans-serif;
+    font-size: 12px;
+    color: var(--t-mainColor);
+}
+/* An editor takes the Start button's room too. */
+#autoclicker[sheet] .autoclicker {
+    height: 182px;
+}
+#autoclicker[sheet] #ac-start {
+    display: none;
+}
+.autoclicker [hidden] {
+    display: none !important;
+}
+.ac-view {
+    display: none;
+    height: 100%;
+    flex-direction: column;
+    gap: 5px;
+}
+.ac-view.active {
+    display: flex;
+}
+.ac-spacer {
+    flex: 1;
+}
+
+/* Header: Basic / Advanced, and reset. */
+.ac-head {
+    height: 26px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.autoclicker .segmented {
+    height: 26px;
+}
+.autoclicker .segmented button {
+    padding: 0 11px 2px;
+    white-space: nowrap;
+}
+.autoclicker .ac-head .small-button.icon-only {
+    width: 26px;
+    height: 26px;
+}
+.autoclicker .small-button .codicon {
+    font-size: 14px;
+    transform: translateY(1px);
+}
+.autoclicker .small-button.compact {
+    height: 24px;
+    padding: 0 9px 2px;
+    font-size: 11.5px;
+}
+.autoclicker .small-button .icon-mouse {
+    --icon-size: 13px;
+}
+
+/* Cards */
+.ac-panel {
+    flex: 1;
+    min-height: 0;
+}
+.ac-basic {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+}
+.ac-advanced {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 5px;
+    align-content: start;
+    overflow-y: auto;
+    padding-right: 1px;
+}
+.ac-section {
+    grid-column: 1 / -1;
+    padding: 4px 2px 0;
+    font-size: 11px;
+    opacity: .65;
+}
+.ac-section:first-child {
+    padding-top: 0;
+}
+.ac-tile {
+    box-sizing: border-box;
+    height: 34px;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 6px 0 10px;
+    background-color: var(--t-settingsRowBg);
+    border: var(--t-boxBorder);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color .1s linear;
+}
+.ac-basic .ac-tile {
+    height: 36px;
+}
+.ac-advanced .ac-tile {
+    gap: 8px;
+    padding-left: 9px;
+}
+.ac-tile:hover {
+    background-color: color-mix(in srgb, var(--t-settingsRowBg), var(--t-contrastColor) 5%);
+}
+.ac-tile-icon {
+    flex: none;
+    width: 18px;
+    font-size: 17px !important;
+    text-align: center;
+    color: var(--t-mainColor);
+}
+.ac-tile .icon {
+    --icon-size: 16px;
+}
+.ac-tile-name {
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.ac-tile .number-input,
+.ac-tile .key-input,
+.ac-tile .small-button,
+.ac-tile .segmented {
+    height: 26px;
+    flex: none;
+}
+.ac-tile .number-input {
+    min-width: 54px;
+    padding: 0 8px 2px;
+    font-size: 12.5px;
+}
+.ac-tile .key-input {
+    max-width: 112px;
+    padding: 0 12px 2px;
+}
+.ac-tile .segmented button {
+    padding: 0 7px 2px;
+    font-size: 11.5px;
+}
+.ac-tile .small-button {
+    padding: 0 8px 2px;
+}
+
+/* A button that shows a value and opens its editor, or a list of choices. */
+.autoclicker .ac-value {
+    max-width: 124px;
+    gap: 4px;
+}
+.ac-value-text {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.ac-chevron {
+    flex: none;
+    font-size: 12px !important;
+    opacity: .6;
+}
+.autoclicker .switch {
+    position: relative;
+    right: auto;
+    flex: none;
+}
+.autoclicker .switch::after {
+    display: none;
+}
+.autoclicker .key-input.listening {
+    background-color: var(--t-inputActive);
+}
+
+/* Editors */
+.ac-sheet-head {
+    height: 28px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.ac-sheet-title {
+    font-size: 13px;
+}
+.ac-sheet-body {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.ac-row {
+    box-sizing: border-box;
+    flex: none;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 8px;
+    background-color: var(--t-settingsRowBg);
+    border: var(--t-boxBorder);
+    border-radius: 5px;
+}
+.ac-row-label {
+    flex: none;
+    opacity: .75;
+    white-space: nowrap;
+}
+.ac-row .number-input,
+.ac-row .key-input,
+.ac-row .small-button,
+.ac-row .segmented,
+.ac-row .text-input {
+    height: 24px;
+    flex: none;
+    font-size: 11.5px;
+}
+.ac-row .number-input {
+    padding: 0 6px 1px;
+}
+.ac-row .number-input span:not(.unit) {
+    opacity: .6;
+}
+.ac-row .key-input {
+    max-width: 150px;
+    padding: 0 10px 1px;
+}
+.ac-row .segmented button {
+    padding: 0 9px 2px;
+}
+.ac-row .text-input {
+    flex: 1;
+    min-width: 0;
+    padding: 0 8px 1px;
+}
+.ac-hint {
+    min-width: 0;
+    font-size: 11px;
+    line-height: 13px;
+    opacity: .65;
+}
+.ac-count {
+    font-size: 11px;
+    opacity: .6;
+    font-variant-numeric: tabular-nums;
+}
+
+/* The lists of inputs and targets */
+.ac-list {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 4px;
+    overflow-y: auto;
+    background-color: var(--t-settingsRowBgAlt);
+    border: var(--t-boxBorder);
+    border-radius: 5px;
+}
+.ac-list .ac-row {
+    height: 30px;
+    border-radius: 4px;
+}
+.ac-list .ac-row > .icon,
+.ac-list .ac-row > .codicon {
+    flex: none;
+    font-size: 15px;
+    --icon-size: 15px;
+}
+.ac-num {
+    flex: none;
+    width: 14px;
+    text-align: right;
+    font-size: 10.5px;
+    opacity: .5;
+}
+.ac-empty {
+    margin: auto;
+    padding: 0 16px;
+    text-align: center;
+    opacity: .65;
+}
+.ac-hold.selected {
+    background-color: var(--t-buttonFeaturedBg);
+    color: var(--t-buttonFeaturedColor);
+    border-color: transparent;
+}
+.ac-hold.selected:hover {
+    background-color: var(--t-buttonFeaturedHover);
+}
+
+/* Speed */
+.ac-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    flex: 1;
+    min-width: 0;
+    height: 16px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+}
+.ac-slider:focus-visible {
+    outline: none;
+}
+.ac-slider::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 2px;
+    background: linear-gradient(to right, var(--t-accent) var(--fill, 0%), var(--t-settingsButtonToggleBorder) var(--fill, 0%));
+}
+.ac-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 14px;
+    height: 14px;
+    margin-top: -5px;
+    border-radius: 50%;
+    background: var(--t-accent);
+    border: 2px solid var(--t-settingsRowBg);
+    box-sizing: border-box;
+    transition: transform .1s ease;
+}
+.ac-slider:hover::-webkit-slider-thumb,
+.ac-slider:focus-visible::-webkit-slider-thumb {
+    transform: scale(1.15);
+}
+.ac-readout {
+    flex: none;
+    width: 78px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+.ac-presets .small-button {
+    min-width: 34px;
+    padding: 0 6px 2px;
+    justify-content: center;
+}
+
+/* Apps */
+.ac-chips {
+    flex: 1;
+    overflow: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 5px;
+    padding: 6px;
+    background-color: var(--t-settingsRowBgAlt);
+    border: var(--t-boxBorder);
+    border-radius: 5px;
+}
+.ac-chips.off {
+    opacity: .45;
+    pointer-events: none;
+}
+.ac-chip {
+    height: 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0 3px 1px 8px;
+    border-radius: 12px;
+    background-color: var(--t-settingsRowBg);
+    border: solid 1px var(--t-settingsButtonToggleBorder);
+    font-size: 11.5px;
+}
+.ac-chip .remove-button {
+    width: 18px;
+    height: 18px;
+    border-radius: 9px;
+    font-size: 11px;
+}
+
+/* Scrollbars: the thumb keeps clear of what it scrolls */
+.ac-advanced::-webkit-scrollbar,
+.ac-list::-webkit-scrollbar,
+.ac-chips::-webkit-scrollbar {
+    width: 10px;
+}
+.ac-advanced::-webkit-scrollbar-track,
+.ac-list::-webkit-scrollbar-track,
+.ac-chips::-webkit-scrollbar-track {
+    background: transparent;
+    margin: 3px 0;
+}
+.ac-advanced::-webkit-scrollbar-thumb,
+.ac-list::-webkit-scrollbar-thumb,
+.ac-chips::-webkit-scrollbar-thumb {
+    background-color: var(--t-scrollbarThumb);
+    border: 2px solid transparent;
+    background-clip: padding-box;
+    border-radius: 5px;
+}
+.ac-advanced::-webkit-scrollbar-thumb:hover,
+.ac-list::-webkit-scrollbar-thumb:hover,
+.ac-chips::-webkit-scrollbar-thumb:hover {
+    background-color: var(--t-scrollbarThumbHover);
+}
+.ac-advanced::-webkit-scrollbar-button,
+.ac-list::-webkit-scrollbar-button,
+.ac-chips::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+}
+@supports not selector(::-webkit-scrollbar) {
+    .ac-advanced,
+    .ac-list {
+        scrollbar-width: thin;
+        scrollbar-color: var(--t-scrollbarThumb) transparent;
+    }
+}
+
+/* Settings can't change while it clicks. */
+#autoclicker[running] .autoclicker {
+    opacity: .5;
+    pointer-events: none;
+}

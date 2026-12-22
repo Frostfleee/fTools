@@ -1,0 +1,530 @@
+[theme="light"] {
+    --t-windowTitle: #3d3d3d;
+    --t-windowTitleFocus: #020202;
+    --t-windowTitleButton: #777;
+    --t-windowTitleMinimizeHover: #000;
+
+    --t-mainBg: #ececec;
+    --t-windowBg: #f1f1f1;
+    --t-boxBg: #efefef;
+    --t-popupBg: #efefef;
+    --t-dialogBg: #f9f9f9;
+    --t-dialogFooterBg: #ececec;
+    --t-dialogBorder: #cacaca;
+    --t-dialogBackdrop: #0000001f;
+    --t-tooltipBg: #f9f9f9;
+    --t-tooltipBorder: #e0e0e080;
+    --t-dropdownBg: #efefef;
+    --t-dropdownToggleBg: #efefef;
+    --t-settingsButtonToggleBg: #f0f0f0;
+    --t-settingsButtonToggleBgAlt: #f7f7f7;
+    --t-settingsRowBg: #e5e5e5;
+    --t-settingsRowBgAlt: #ececec;
+
+    --t-danger: #ee4836;
+    --t-success: #03c93f;
+    --t-warning: #ffa600;
+
+    --t-mainColor: #1b1b1b;
+    --t-contrastColor: #000;
+    --t-placeholderColor: #2d2d2d;
+    --t-warnCountColor: #fff;
+
+    --t-accent: #005fb8;
+    --t-accentHover: #0067c4;
+
+    --t-windowBorder: #c4c4c4;
+    --t-boxBorder: 1px solid #cacaca;
+    --t-dropdownToggleBorder: #cacaca;
+    --t-settingsButtonToggleBorder: #afafaf;
+    --t-settingsButtonToggleBorderAlt: #b4b4b4;
+    --t-checkboxBorder: #61616190;
+    --t-swatchBorder: #0000002e;
+    --t-sliderBorder: #5a5a5a;
+    --t-sliderBorderChecked: #005fb8;
+
+    --t-sidebarHover: #f1f1f1;
+    --t-sidebarActive: #e0e0e0;
+    --t-inputActive: #e2e2e2;
+    --t-dropdownToggleBgHover: #e2e2e2;
+    --t-settingsButtonToggleBgHover: #fcfcfc;
+    --t-settingsButtonToggleBgHoverAlt: #ffffff;
+    --t-dropdownOptionHover: #e4e4e4;
+    --t-dropdownOptionActive: #e2e2e2;
+    --t-dropdownOptionBorderActive: transparent;
+    --t-clearButtonHover: #e2e2e2;
+
+    --t-buttonBg: #00000009;
+    --t-buttonHover: #00000012;
+    --t-buttonFeaturedBg: #005fb8;
+    --t-buttonFeaturedHover: #0067c4;
+    --t-buttonFeaturedColor: #fff;
+    --t-toolButtonBg: transparent;
+
+    --t-inputHoverShadow: #8a8a8a;
+    --t-inputFocusShadow: #005fb8;
+
+    --t-sliderTrackFill: #005fb8;
+    --t-sliderThumbBg: #005fb8;
+    --t-sliderThumbBorder: #fff;
+    --t-qrLoading: #005fb8;
+
+    --t-scrollbarThumb: #86868680;
+    --t-scrollbarThumbHover: #70707080;
+
+    --t-acButtonStart1: #fff;
+    --t-acButtonStart2: #eee;
+    --t-acButtonStop1: #000;
+    --t-acButtonStop2: #222;
+    --t-acButtonStopBg: #ee4836;
+    --t-acButtonStopBgHover: #f64e3c;
+
+    --t-checkboxCheckedBg: #005fb8;
+    --t-checkboxCheckmarkColor: #fff;
+    --t-checkboxBg: transparent;
+
+    --t-sliderBg: #ededed;
+    --t-sliderKnob: #5a5a5a;
+    --t-sliderKnobChecked: #fff;
+
+    --t-swatchGradient1: #ffffff26;
+    --t-swatchGradient2: #ffffff0d;
+    --t-swatchDefaultColor: transparent;
+    --t-colorPickerFrameBg: transparent;
+
+    --t-loadingBarBg: #00000033;
+
+    --t-windowDragBorder: transparent;
+    --t-dashGap: transparent;
+}
+
+[theme="dark"] {
+    --t-windowTitle: #a2a2a2;
+    --t-windowTitleFocus: #fdfdfd;
+    --t-windowTitleButton: #888;
+    --t-windowTitleMinimizeHover: #fff;
+
+    --t-mainBg: #202020ff;
+    --t-windowBg: #272727;
+    --t-boxBg: #333;
+    --t-popupBg: #2e2e2e;
+    --t-dialogBg: #2b2b2b;
+    --t-dialogFooterBg: #202020;
+    --t-dialogBorder: #3a3a3a;
+    --t-dialogBackdrop: #0000004d;
+    --t-tooltipBg: #2c2c2c;
+    --t-tooltipBorder: #1d1d1d80;
+    --t-dropdownBg: #2e2e2e;
+    --t-dropdownToggleBg: #333;
+    --t-settingsButtonToggleBg: #3c3c3c;
+    --t-settingsButtonToggleBgAlt: #353535;
+    --t-settingsRowBg: #333;
+    --t-settingsRowBgAlt: #202020ff;
+
+    --t-danger: #e74c3c;
+    --t-success: #2ecc70;
+    --t-warning: #ffb413;
+
+    --t-mainColor: #eaeaea;
+    --t-contrastColor: #fff;
+    --t-placeholderColor: #cacaca;
+    --t-warnCountColor: #000;
+
+    --t-accent: #4cc2ff;
+    --t-accentHover: #48b2e9;
+
+    --t-windowBorder: #1d1d1d;
+    --t-boxBorder: 1px solid transparent;
+    --t-dropdownToggleBorder: transparent;
+    --t-settingsButtonToggleBorder: #3f3f3f;
+    --t-settingsButtonToggleBorderAlt: #3a3a3a;
+    --t-checkboxBorder: #808080a0;
+    --t-swatchBorder: #ffffff2e;
+    --t-sliderBorder: #c7c7c7;
+    --t-sliderBorderChecked: #4cc2ff;
+
+    --t-sidebarHover: #ffffff0f;
+    --t-sidebarActive: #ffffff0a;
+    --t-inputActive: #ffffff0a;
+    --t-dropdownToggleBgHover: #3c3c3c;
+    --t-settingsButtonToggleBgHover: #404040;
+    --t-settingsButtonToggleBgHoverAlt: #3b3b3b;
+    --t-dropdownOptionHover: #ffffff17;
+    --t-dropdownOptionActive: #ffffff0f;
+    --t-dropdownOptionBorderActive: transparent;
+    --t-clearButtonHover: #474747;
+
+    --t-buttonBg: #ffffff10;
+    --t-buttonHover: #ffffff17;
+    --t-buttonFeaturedBg: #4cc2ff;
+    --t-buttonFeaturedHover: #48b2e9;
+    --t-buttonFeaturedColor: #000;
+    --t-toolButtonBg: transparent;
+
+    --t-inputHoverShadow: #a4a4a4;
+    --t-inputFocusShadow: #4cc2ff;
+
+    --t-sliderTrackFill: #4cc2ff;
+    --t-sliderThumbBg: #4cc2ff;
+    --t-sliderThumbBorder: #434343;
+    --t-qrLoading: #4cc2ff;
+
+    --t-scrollbarThumb: #8a8a8a80;
+    --t-scrollbarThumbHover: #9e9e9e80;
+
+    --t-acButtonStart1: #000;
+    --t-acButtonStart2: #222;
+    --t-acButtonStop1: #fff;
+    --t-acButtonStop2: #eee;
+    --t-acButtonStopBg: #e74c3c;
+    --t-acButtonStopBgHover: #e5402f;
+
+    --t-checkboxCheckedBg: #3cafe9;
+    --t-checkboxCheckmarkColor: #000;
+    --t-checkboxBg: transparent;
+
+    --t-sliderBg: #00000033;
+    --t-sliderKnob: #c7c7c7;
+    --t-sliderKnobChecked: #000;
+
+    --t-swatchGradient1: #ffffff26;
+    --t-swatchGradient2: #ffffff0d;
+    --t-swatchDefaultColor: transparent;
+    --t-colorPickerFrameBg: transparent;
+
+    --t-loadingBarBg: #00000033;
+
+    --t-windowDragBorder: transparent;
+    --t-dashGap: transparent;
+}
+
+[theme="transparent"] {
+    --t-windowTitle: #a2a2a2;
+    --t-windowTitleFocus: #fdfdfd;
+    --t-windowTitleButton: #999;
+    --t-windowTitleMinimizeHover: #fff;
+
+    --t-mainBg: #0000aa05;
+    --t-windowBg: #cccccc07;
+    --t-boxBg: #cbcbcb0a;
+    --t-popupBg: #3e4144;
+    --t-dialogBg: #3e4144;
+    --t-dialogFooterBg: #35383b;
+    --t-dialogBorder: #bbbbbb26;
+    --t-dialogBackdrop: #0000004d;
+    --t-tooltipBg: #3e4144;
+    --t-tooltipBorder: transparent;
+    --t-dropdownBg: #3e4144;
+    --t-dropdownToggleBg: #cbcbcb0a;
+    --t-settingsButtonToggleBg: #a3a3a30f;
+    --t-settingsButtonToggleBgAlt: #aaaaaa0f;
+    --t-settingsRowBg: #cbcbcb0a;
+    --t-settingsRowBgAlt: transparent;
+
+    --t-danger: #e74c3c;
+    --t-success: #2ecc70;
+    --t-warning: #ffb413;
+
+    --t-mainColor: #eee;
+    --t-contrastColor: #fff;
+    --t-placeholderColor: #d0d0d0;
+    --t-warnCountColor: #000;
+
+    --t-accent: #4cc2ff;
+    --t-accentHover: #48b2e9;
+
+    --t-windowBorder: #bbbbbb26;
+    --t-boxBorder: 1px solid transparent;
+    --t-dropdownToggleBorder: transparent;
+    --t-settingsButtonToggleBorder: transparent;
+    --t-settingsButtonToggleBorderAlt: transparent;
+    --t-checkboxBorder: #ececec70;
+    --t-swatchBorder: #6d686eaa;
+    --t-sliderBorder: #ecececa0;
+    --t-sliderBorderChecked: #4cc2ff;
+
+    --t-sidebarHover: #6b6a6b16;
+    --t-sidebarActive: #6b6a6b24;
+    --t-inputActive: #6b6a6b30;
+    --t-dropdownToggleBgHover: #6d686e30;
+    --t-settingsButtonToggleBgHover: #c3c3c312;
+    --t-settingsButtonToggleBgHoverAlt: #c8c8c812;
+    --t-dropdownOptionHover: #abaaab15;
+    --t-dropdownOptionActive: #abaaab20;
+    --t-dropdownOptionBorderActive: transparent;
+    --t-clearButtonHover: #abaaab20;
+
+    --t-buttonBg: #6d686e20;
+    --t-buttonHover: #6d686e14;
+    --t-buttonFeaturedBg: #4cc2ff;
+    --t-buttonFeaturedHover: #48b2e9;
+    --t-buttonFeaturedColor: #000;
+    --t-toolButtonBg: transparent;
+
+    --t-inputHoverShadow: #d4d4d4;
+    --t-inputFocusShadow: #4cc2ff;
+
+    --t-sliderTrackFill: #4cc2ff;
+    --t-sliderThumbBg: #4cc2ff;
+    --t-sliderThumbBorder: #333538;
+    --t-qrLoading: #4cc2ff;
+
+    --t-scrollbarThumb: #ffffff32;
+    --t-scrollbarThumbHover: #ffffff42;
+
+    --t-acButtonStart1: #000;
+    --t-acButtonStart2: #222;
+    --t-acButtonStop1: #fff;
+    --t-acButtonStop2: #eee;
+    --t-acButtonStopBg: #e74c3c;
+    --t-acButtonStopBgHover: #e5402f;
+
+    --t-checkboxCheckedBg: #3cafe9;
+    --t-checkboxCheckmarkColor: #000;
+    --t-checkboxBg: transparent;
+
+    --t-sliderBg: #0c070d20;
+    --t-sliderKnob: #ecececa0;
+    --t-sliderKnobChecked: #000;
+
+    --t-swatchGradient1: #ffffff26;
+    --t-swatchGradient2: #ffffff0d;
+    --t-swatchDefaultColor: #27e78e;
+    --t-colorPickerFrameBg: transparent;
+
+    --t-loadingBarBg: #95909040;
+
+    --t-windowDragBorder: transparent;
+    --t-dashGap: transparent;
+}
+
+[theme="light"][contrast] {
+    --t-windowTitle: #000;
+    --t-windowTitleFocus: #000;
+    --t-windowTitleButton: #000;
+    --t-windowTitleMinimizeHover: #000;
+
+    --t-mainBg: #fff;
+    --t-windowBg: #fff;
+    --t-boxBg: #fff;
+    --t-popupBg: #fff;
+    --t-dialogBg: #fff;
+    --t-dialogFooterBg: #fff;
+    --t-dialogBorder: #000;
+    --t-dialogBackdrop: transparent;
+    --t-tooltipBg: #fff;
+    --t-tooltipBorder: #000;
+    --t-dropdownBg: #fff;
+    --t-dropdownToggleBg: #fff;
+    --t-settingsButtonToggleBg: #fff;
+    --t-settingsButtonToggleBgAlt: #fff;
+    --t-settingsRowBg: #fff;
+    --t-settingsRowBgAlt: #fff;
+
+    --t-danger: #000;
+    --t-success: #000;
+    --t-warning: #000;
+
+    --t-mainColor: #000;
+    --t-contrastColor: #000;
+    --t-placeholderColor: #000;
+    --t-warnCountColor: #000;
+
+    --t-accent: #fff;
+    --t-accentHover: #fff;
+
+    --t-windowBorder: #000;
+    --t-boxBorder: 1px solid #000;
+    --t-dropdownToggleBorder: #000;
+    --t-settingsButtonToggleBorder: #000;
+    --t-settingsButtonToggleBorderAlt: #000;
+    --t-checkboxBorder: #000;
+    --t-swatchBorder: #000;
+    --t-sliderBorder: #000;
+    --t-sliderBorderChecked: #000;
+
+    --t-sidebarHover: #fff;
+    --t-sidebarActive: #fff;
+    --t-inputActive: #fff;
+    --t-dropdownToggleBgHover: #fff;
+    --t-settingsButtonToggleBgHover: #fff;
+    --t-settingsButtonToggleBgHoverAlt: #fff;
+    --t-dropdownOptionHover: #fff;
+    --t-dropdownOptionActive: #fff;
+    --t-dropdownOptionBorderActive: #000;
+    --t-clearButtonHover: #fff;
+
+    --t-buttonBg: #fff;
+    --t-buttonHover: #fff;
+    --t-buttonFeaturedBg: #000;
+    --t-buttonFeaturedHover: #000;
+    --t-buttonFeaturedColor: #fff;
+    --t-toolButtonBg: #fff;
+
+    --t-inputHoverShadow: #fff;
+    --t-inputFocusShadow: #fff;
+
+    --t-sliderTrackFill: #000;
+    --t-sliderThumbBg: #000;
+    --t-sliderThumbBorder: #fff;
+
+    --t-scrollbarThumb: #000;
+    --t-scrollbarThumbHover: #000;
+
+    --t-acButtonStart1: #fff;
+    --t-acButtonStart2: #fff;
+    --t-acButtonStop1: #000;
+    --t-acButtonStop2: #000;
+    --t-acButtonStopBg: #fff;
+    --t-acButtonStopBgHover: #fff;
+
+    --t-checkboxCheckedBg: #000;
+    --t-checkboxCheckmarkColor: #fff;
+    --t-checkboxBg: #fff;
+
+    --t-sliderBg: #fff;
+    --t-sliderKnob: #000;
+    --t-sliderKnobChecked: #000;
+    --t-qrLoading: #000;
+
+    --t-swatchGradient1: #ffffff26;
+    --t-swatchGradient2: #ffffff0d;
+    --t-swatchDefaultColor: #fff;
+    --t-colorPickerFrameBg: #fff;
+
+    --t-loadingBarBg: #fff;
+
+    --t-windowDragBorder: #fff;
+    --t-dashGap: #fff;
+}
+
+[theme="dark"][contrast] {
+    --t-windowTitle: #fff;
+    --t-windowTitleFocus: #fff;
+    --t-windowTitleButton: #fff;
+    --t-windowTitleMinimizeHover: #fff;
+
+    --t-mainBg: #000;
+    --t-windowBg: #000;
+    --t-boxBg: #000;
+    --t-popupBg: #000;
+    --t-dialogBg: #000;
+    --t-dialogFooterBg: #000;
+    --t-dialogBorder: #fff;
+    --t-dialogBackdrop: transparent;
+    --t-tooltipBg: #000;
+    --t-tooltipBorder: #fff;
+    --t-dropdownBg: #000;
+    --t-dropdownToggleBg: #000;
+    --t-settingsButtonToggleBg: #000;
+    --t-settingsButtonToggleBgAlt: #000;
+    --t-settingsRowBg: #000;
+    --t-settingsRowBgAlt: #000;
+
+    --t-danger: #fff;
+    --t-success: #fff;
+    --t-warning: #fff;
+
+    --t-mainColor: #fff;
+    --t-contrastColor: #fff;
+    --t-placeholderColor: #fff;
+    --t-warnCountColor: #fff;
+
+    --t-accent: #000;
+    --t-accentHover: #000;
+
+    --t-windowBorder: #fff;
+    --t-boxBorder: 1px solid #fff;
+    --t-dropdownToggleBorder: #fff;
+    --t-settingsButtonToggleBorder: #fff;
+    --t-settingsButtonToggleBorderAlt: #fff;
+    --t-checkboxBorder: #fff;
+    --t-swatchBorder: #fff;
+    --t-sliderBorder: #fff;
+    --t-sliderBorderChecked: #fff;
+
+    --t-sidebarHover: #000;
+    --t-sidebarActive: #000;
+    --t-inputActive: #000;
+    --t-dropdownToggleBgHover: #000;
+    --t-settingsButtonToggleBgHover: #000;
+    --t-settingsButtonToggleBgHoverAlt: #000;
+    --t-dropdownOptionHover: #000;
+    --t-dropdownOptionActive: #000;
+    --t-dropdownOptionBorderActive: #fff;
+    --t-clearButtonHover: #000;
+
+    --t-buttonBg: #000;
+    --t-buttonHover: #000;
+    --t-buttonFeaturedBg: #fff;
+    --t-buttonFeaturedHover: #fff;
+    --t-buttonFeaturedColor: #000;
+    --t-toolButtonBg: #000;
+
+    --t-inputHoverShadow: #000;
+    --t-inputFocusShadow: #000;
+
+    --t-sliderTrackFill: #fff;
+    --t-sliderThumbBg: #fff;
+    --t-sliderThumbBorder: #000;
+    --t-qrLoading: #000;
+
+    --t-scrollbarThumb: #fff;
+    --t-scrollbarThumbHover: #fff;
+
+    --t-acButtonStart1: #000;
+    --t-acButtonStart2: #000;
+    --t-acButtonStop1: #fff;
+    --t-acButtonStop2: #fff;
+    --t-acButtonStopBg: #000;
+    --t-acButtonStopBgHover: #000;
+
+    --t-checkboxCheckedBg: #fff;
+    --t-checkboxCheckmarkColor: #000;
+    --t-checkboxBg: #000;
+
+    --t-sliderBg: #000;
+    --t-sliderKnob: #fff;
+    --t-sliderKnobChecked: #fff;
+
+    --t-swatchGradient1: #ffffff26;
+    --t-swatchGradient2: #ffffff0d;
+    --t-swatchDefaultColor: #000;
+    --t-colorPickerFrameBg: #000;
+
+    --t-loadingBarBg: #000;
+
+    --t-windowDragBorder: #000;
+    --t-dashGap: #000;
+}
+
+[theme="transparent"][background-active][bg-brightness="light"] {
+    --t-windowTitle: #000;
+    --t-windowTitleFocus: #000;
+    --t-windowTitleButton: #000;
+    --t-windowTitleMinimizeHover: #000;
+    --t-mainColor: #000;
+    --t-contrastColor: #000;
+    --t-tooltipBorder: #bbbbbb80;
+    --t-placeholderColor: #000;
+    --t-checkboxBorder: #13131370;
+    --t-sliderBorder: #131313a0;
+    --t-sliderKnob: #131313a0;
+    --t-dialogFooterBg: #0000000d;
+    --t-dialogBorder: #0000001f;
+    --t-dialogBackdrop: #0000001f;
+}
+
+[theme="transparent"][background-active][bg-brightness="dark"] {
+    --t-windowTitle: #a2a2a2;
+    --t-windowTitleFocus: #fdfdfd;
+    --t-windowTitleButton: #999;
+    --t-windowTitleMinimizeHover: #fff;
+    --t-mainColor: #eee;
+    --t-contrastColor: #fff;
+    --t-tooltipBorder: #bbbbbb80;
+    --t-placeholderColor: #d0d0d0;
+    --t-dialogFooterBg: #00000026;
+    --t-dialogBorder: #ffffff1a;
+    --t-dialogBackdrop: #0000004d;
+}

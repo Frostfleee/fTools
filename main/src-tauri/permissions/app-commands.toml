@@ -1,0 +1,6 @@
+"$schema" = "../gen/schemas/desktop-schema.json"
+
+[[permission]]
+identifier = "allow-app-commands"
+description = "Allows this app's own file-conversion, blur-patch, autoclicker and song commands"
+commands.allow = ["check_for_update", "open_project_page", "install_update", "begin_conversion", "cancel_conversion", "media_info", "existing_output_folder", "allow_background_media", "convert_image", "convert_audio", "convert_video", "autoclicker_start", "autoclicker_stop", "pick_point_start", "pick_point_cancel", "running_apps", "song_apps", "song_identify", "song_stop", "song_open"]

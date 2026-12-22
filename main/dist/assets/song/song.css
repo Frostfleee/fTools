@@ -1,0 +1,197 @@
+/*——/ Song Identifier /—————————————————————————————————————*/
+
+/* The shared controls (segmented switch, small buttons, the start button)
+   are in styles.css; this lays out the tab: what to listen to on top, and a
+   card that shows how it's going and then the song. */
+
+.song {
+    position: relative;
+    top: 5px;
+    left: 5px;
+    width: 455px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-family: "Segoe UI Variable Text", "Segoe UI", sans-serif;
+    font-size: 12px;
+    color: var(--t-mainColor);
+}
+.song [hidden] {
+    display: none !important;
+}
+
+/* What to listen to */
+.song-bar {
+    flex: none;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: opacity .1s linear;
+}
+.song-bar[inert] {
+    opacity: .5;
+}
+.song .segmented {
+    height: 26px;
+}
+.song .segmented button {
+    padding: 0 11px 2px;
+    white-space: nowrap;
+}
+.song-app {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    height: 26px;
+}
+.song-app .dropdown-toggle {
+    box-sizing: border-box;
+    inset: 0;
+    padding: 0 26px 2px 9px;
+    font-size: 12px;
+    background-color: var(--t-settingsButtonToggleBg);
+    border: solid 1px var(--t-settingsButtonToggleBorder);
+}
+.song-app .dropdown-toggle:hover {
+    background-color: var(--t-settingsButtonToggleBgHover);
+}
+.song-hint {
+    min-width: 0;
+    font-size: 11px;
+    line-height: 13px;
+    opacity: .65;
+}
+
+/* The card */
+.song-card {
+    box-sizing: border-box;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    background-color: var(--t-settingsRowBg);
+    border: var(--t-boxBorder);
+    border-radius: 5px;
+}
+.song-message {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 20px;
+    text-align: center;
+}
+.song-message > .codicon {
+    font-size: 24px;
+    opacity: .7;
+}
+.song-message > span {
+    opacity: .7;
+}
+
+/* Moves with the sound being heard. */
+.song-bars {
+    height: 32px;
+    display: none;
+    align-items: center;
+    gap: 4px;
+}
+.song-card.listening .song-bars {
+    display: flex;
+}
+.song-card.listening .song-message > .codicon {
+    display: none;
+}
+.song-bars span {
+    width: 4px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: var(--t-accent);
+    transition: height .1s ease-out;
+}
+
+/* The song */
+.song-result {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 12px 0 10px;
+}
+.song-cover {
+    flex: none;
+    width: 96px;
+    height: 96px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 5px;
+    background-color: var(--t-settingsRowBgAlt);
+    border: var(--t-boxBorder);
+}
+.song-cover .codicon {
+    font-size: 28px;
+    opacity: .5;
+}
+.song-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.song-cover img:not([hidden]) {
+    display: block;
+}
+.song-cover:has(img:not([hidden])) .codicon {
+    display: none;
+}
+.song-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    -webkit-user-select: text;
+    user-select: text;
+}
+.song-title {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    font-size: 15px;
+    line-height: 19px;
+    font-weight: 600;
+    color: var(--t-contrastColor);
+}
+.song-artist,
+.song-album {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.song-artist {
+    font-size: 12.5px;
+}
+.song-album {
+    font-size: 11px;
+    opacity: .6;
+}
+.song-actions {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.song-actions .small-button {
+    justify-content: center;
+}
+.song-actions .codicon {
+    font-size: 14px;
+    transform: translateY(1px);
+}

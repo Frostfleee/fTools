@@ -1,0 +1,26 @@
+name: Bug report
+description: Something in fTools doesn't work
+labels: [bug]
+body:
+  - type: dropdown
+    attributes:
+      label: Tool
+      options: [Font Styler, Color Format, Media File Converter, Auto Clicker, Song Identifier, QR Code Maker, Settings, Other]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened
+      placeholder: What you did, what you expected and what you got.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: fTools version
+      description: Shown in Settings.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2

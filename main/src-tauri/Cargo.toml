@@ -1,0 +1,71 @@
+[package]
+name = "ftools"
+version = "1.0.0"
+description = "fTools"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-global-shortcut = "2"
+tokio = { version = "1", features = ["time", "sync", "macros"] }
+rand = "0.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+reqwest = { version = "0.13", default-features = false, features = ["native-tls", "system-proxy"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "bmp", "ico", "tiff", "webp", "avif"] }
+img-parts = "0.4"
+libheif-rs = { version = "2", features = ["latest"] }
+ico = "0.5"
+symphonia = { version = "0.6", features = ["all"] }
+hound = "3"
+flacenc = "0.5"
+mp3lame-encoder = "0.2"
+vorbis_rs = "0.5"
+opus-rs = "0.1"
+ogg = "0.9"
+rubato = "0.15"
+realfft = "3"
+base64 = "0.22"
+crc32fast = "1"
+openh264 = "0.9.8"
+windows-core = "0.62"
+windows = { version = "0.62", features = [
+    "Win32_Media_MediaFoundation",
+    "Win32_System_Com",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_Media",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+    "Win32_UI_HiDpi",
+    "Win32_Security",
+    "Win32_Media_Audio",
+    "Win32_Media_Audio_Endpoints",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Com_StructuredStorage",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Variant",
+] }
+tauri-plugin-single-instance = "2.4.3"
+window-vibrancy = "0.8.0"
+tauri-plugin-prevent-default = { version = "5", features = ["platform-windows"] }
+vpx_sys = { package = "env-libvpx-sys", version = "5", features = ["generate"] }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
+
+[[bin]]
+name = "ftools"
+path = "src/main.rs"
